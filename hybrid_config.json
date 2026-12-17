@@ -1,0 +1,35 @@
+{
+    "features": [
+        "koi_period",
+        "koi_duration",
+        "koi_depth",
+        "koi_model_snr",
+        "koi_impact",
+        "koi_steff",
+        "koi_srad",
+        "koi_slogg"
+    ],
+    "rf_threshold": 0.49999999999999994,
+    "xgb_threshold": 0.48999999999999994,
+    "cnn_threshold": 0.54,
+    "hybrid_threshold": 0.5449999999999999,
+    "xgb_weight": 0.30000000000000004,
+    "cnn_weight": 0.7,
+    "selected_model": "Hybrid XGB + CNN",
+    "tabular_training_samples": 9225,
+    "cnn_training_samples": 359,
+    "validation_samples": 119,
+    "test_samples": 119,
+    "global_input_shape": [
+        256,
+        2
+    ],
+    "local_input_shape": [
+        128,
+        2
+    ],
+    "label_mapping": {
+        "0": "False Positive",
+        "1": "Planet-like"
+    }
+}
